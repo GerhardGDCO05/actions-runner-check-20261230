@@ -1,0 +1,10 @@
+name: Runner check
+on: push
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Confirm runner assignment
+        run: echo "Runner OK"
